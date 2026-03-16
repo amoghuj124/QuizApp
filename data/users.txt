@@ -1,0 +1,3 @@
+Amogh|1234|0
+admin|a|1
+Sandesh|1234|0

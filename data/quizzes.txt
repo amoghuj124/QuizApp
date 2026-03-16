@@ -1,0 +1,5 @@
+2|SCI|Science|0|
+3|HIST|History|0|
+4|MATH|Mathematics|0|
+5|LIT|Literature|0|
+6|General Knowledge|GK Quiz|0|17

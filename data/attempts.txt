@@ -1,0 +1,7 @@
+# Quiz attempts are stored in this file
+# Format: attemptId|username|quizId|userAnswer1;userAnswer2;...|score|totalQuestions|totalPoints|timestamp
+# userAnswerX: 0-based index of user's selected answer
+# Example: 1|john|1|0;1;2|2|3|20|1710346800
+1|Amogh|3|1;0;1;0|3|4|2|1773653824
+2|admin|6|0|1|1|2|1773657492
+3|Amogh|4|1;2;1;1|3|4|3|1773661709
